@@ -1,0 +1,12 @@
+[submodule "medfusion-unlearn"]
+	path = medfusion-unlearn
+	url = https://github.com/inescardos/medfusion-unlearn
+[submodule "create-remain-set"]
+	path = create-remain-set
+	url = https://github.com/inescardos/create-remain-set
+[submodule "forget-set-creation"]
+	path = forget-set-creation
+	url = https://github.com/inescardos/forget-set-creation
+[submodule "patient-retrieval-and-verification"]
+	path = patient-retrieval-and-verification
+	url = https://github.com/inescardos/patient-retrieval-and-verification.git
