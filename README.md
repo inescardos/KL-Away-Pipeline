@@ -15,7 +15,7 @@ Generative models used to synthesize medical images for case-based explanations 
 
 The pipeline is illustrated below:
 
-![Pipeline](pipeline.png)
+![Pipeline](media/unlearn-pipeline.jpg)
 
 ### Pipeline Description
 
@@ -35,7 +35,7 @@ Each synthetic image X_s is passed through a two-stage re-identification attack 
 Based on the verification results:
 
 - **Remain set**: synthetic images with similarity score < 0.5 (anonymous) — the model should preserve its behaviour on these.
-- **Forget set**: all *real training images* belonging to patients whose synthetic images scored > 0.5. This follows the dissertation's definition: if any synthetic image leaks a patient's PII, all of that patient's real training images are added to the Forget set.
+- **Forget set**: all *real training images* belonging to patients whose synthetic images scored > 0.5. If any synthetic image leaks a patient's PII, all of that patient's real training images are added to the Forget set.
 
 **Stage 4 — Machine Unlearning**
 
